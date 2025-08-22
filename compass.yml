@@ -1,0 +1,14 @@
+name: PowerShell-Scripts
+id: ari:cloud:compass:eddcc978-84fc-448e-904c-0d4d7a6ccae6:component/dcebf165-b94d-4d6f-a806-e63f9a99f66a/ade4ca1b-ca33-4a89-9f5c-4f0d032a438c
+description: My everyday PS code as well as a collection of scripts I have downloaded for reference
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links: []
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+  - synced-with-jsm
+customFields: null
